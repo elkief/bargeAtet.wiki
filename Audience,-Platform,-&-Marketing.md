@@ -1,6 +1,6 @@
-## Target Audience:
+## Target Audience
 
-## Platform:
+## Platform
 
-## Competition:
+## Competition
 
