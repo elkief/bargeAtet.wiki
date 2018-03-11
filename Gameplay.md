@@ -1,14 +1,14 @@
-## Overview:
+## Overview
 
-## Gameplay description:
+## Gameplay description
 
-## Controls:
+## Controls
 
 ### Interfaces
 ### Rules
 ### Scoring/Winning conditions
 
-## Features:
+## Features
 
-## Flowchart:
+## Flowchart
 
